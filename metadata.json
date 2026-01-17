@@ -1,0 +1,7 @@
+{
+  "name": "Smart Image Content Editor",
+  "description": "A high-fidelity image editing tool powered by Gemini 2.5 Flash Image. Upload or paste any image, provide a prompt to change numbers, text, or content, and get a professional result that preserves the original layout.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
